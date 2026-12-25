@@ -111,12 +111,12 @@ Vehicle detection in video frames using Python, OpenCV, NumPy, and Haar Cascade 
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=behrad77&show_icons=true&theme=chartreuse-dark&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub stats" height="165"/>
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=behrad77&layout=compact&theme=chartreuse-dark&hide_border=true&langs_count=6" alt="Top languages" height="165"/>
+<img src="https://github-stats-extended.vercel.app/api?username=behrad77&show_icons=true&theme=chartreuse-dark&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub stats" width="49%"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=behrad77&layout=compact&theme=chartreuse-dark&hide_border=true&langs_count=6" alt="Top languages" width="49%"/>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=behrad77&theme=chartreuse-dark&hide_border=true" alt="GitHub streak" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=behrad77&theme=chartreuse-dark&hide_border=true" alt="GitHub streak" width="98%"/>
 
 </div>
 
