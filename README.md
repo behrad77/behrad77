@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003b00,100:00ff41&height=220&section=header&text=root%40behrad77%3A~%24%20whoami&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20%7C%20Frontend%20%7C%20Python%20%E2%80%94%20Seeking%20Werkstudent%20Role&descAlignY=58&descSize=18" width="100%" alt="Header banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=220&section=header&text=Software%20Development%20%7C%20Werkstudent&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20%7C%20Frontend%20%7C%20Python%20%E2%80%94%20Seeking%20Werkstudent%20Role&descAlignY=58&descSize=18" width="100%" alt="Header banner"/>
 
 <div align="center">
 
@@ -14,32 +14,18 @@
 
 
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=00FF41&center=true&vCenter=true&width=760&lines=Seeking+a+Werkstudent+role+in+Software+Development;JavaScript+%7C+Python+%7C+React+%7C+SQL+%7C+Linux;61+JavaScript+projects+%C2%B7+Python+automation+%C2%B7+Web+tools;Based+in+Kaiserslautern%2C+Germany" alt="Typing SVG"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Seeking+a+Werkstudent+role+in+Software+Development;JavaScript+%7C+Python+%7C+React+%7C+SQL+%7C+Linux;61+JavaScript+projects+%C2%B7+Python+automation+%C2%B7+Web+tools;Based+in+Kaiserslautern%2C+Germany" alt="Typing SVG"/></a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-000000?style=for-the-badge&logo=linkedin&logoColor=00ff41)](https://www.linkedin.com/in/mohammad-foad-siroos-zanjani-7a2342158)
-[![Email](https://img.shields.io/badge/Email-Contact-000000?style=for-the-badge&logo=gmail&logoColor=00ff41)](mailto:behradzanjani@gmail.com)
-[![Location](https://img.shields.io/badge/Kaiserslautern-Germany-003b00?style=for-the-badge&logo=googlemaps&logoColor=00ff41)](#)
-![Access granted](https://img.shields.io/badge/ACCESS-GRANTED-00ff41?style=for-the-badge&logo=gnuprivacyguard&logoColor=black)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammad-foad-siroos-zanjani-7a2342158)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:behradzanjani@gmail.com)
+[![Location](https://img.shields.io/badge/Kaiserslautern-Germany-1f6feb?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 ![Profile views](https://komarev.com/ghpvc/?username=behrad77&label=Profile%20views&color=00ff41&style=for-the-badge)
 
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=4" width="100%" alt="divider"/>
 
-```text
-01001101 01101111 01101000 01100001 01101101 01101101 01100001 01100100
-```
-
-```bash
-root@behrad77:~$ whoami
-> Mohammad Foad Siroos Zanjani — M.Sc. CS @ RPTU
-root@behrad77:~$ ./seek_werkstudent.sh --role=fullstack,frontend,python --hours=20
-> [OK] 61 JavaScript projects loaded
-> [OK] Python automation modules online
-> [OK] Linux systems secured
-```
-
-## 💀 `root@behrad77:~$ cat about.txt`
+## 👨‍💻 About me
 
 First-semester M.Sc. Computer Science student at **RPTU Kaiserslautern** (B.Sc. Computer Engineering), based in Kaiserslautern, Germany.
 
@@ -52,7 +38,7 @@ I build internal web tools and dashboards with **JavaScript, HTML5, CSS3, and SQ
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=4" width="100%" alt="divider"/>
 
-## ⚔️ `root@behrad77:~$ ls /arsenal`
+## 🛠️ Tech stack
 
 <div align="center">
 
@@ -60,35 +46,35 @@ I build internal web tools and dashboards with **JavaScript, HTML5, CSS3, and SQ
 
 <br/><br/>
 
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=00ff41)
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00ff41)
-![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=00ff41)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=00ff41)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwind-css&logoColor=00ff41)
-![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=00ff41)
-![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=00ff41)
-![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=00ff41)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=white)
 
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=4" width="100%" alt="divider"/>
 
-## 🕶️ `root@behrad77:~$ ./featured_projects`
+## 🚀 Featured projects
 
 <div align="center">
 
 <a href="https://github.com/behrad77/javascript-practice">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=behrad77&repo=javascript-practice&theme=chartreuse-dark&hide_border=true" alt="JavaScript Practice — 61 Projects"/>
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=behrad77&repo=javascript-practice&theme=tokyonight&hide_border=true" alt="JavaScript Practice — 61 Projects"/>
 </a>
 <a href="https://github.com/behrad77/python-file-organization-pipeline">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=behrad77&repo=python-file-organization-pipeline&theme=chartreuse-dark&hide_border=true" alt="Python File Organization Pipeline"/>
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=behrad77&repo=python-file-organization-pipeline&theme=tokyonight&hide_border=true" alt="Python File Organization Pipeline"/>
 </a>
 
 <a href="https://github.com/behrad77/linux-security-alerts">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=behrad77&repo=linux-security-alerts&theme=chartreuse-dark&hide_border=true" alt="Linux Security Alerts"/>
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=behrad77&repo=linux-security-alerts&theme=tokyonight&hide_border=true" alt="Linux Security Alerts"/>
 </a>
 <a href="https://github.com/behrad77/ftp-upload-tools">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=behrad77&repo=ftp-upload-tools&theme=chartreuse-dark&hide_border=true" alt="FTP Upload Tools"/>
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=behrad77&repo=ftp-upload-tools&theme=tokyonight&hide_border=true" alt="FTP Upload Tools"/>
 </a>
 
 </div>
@@ -113,36 +99,36 @@ Vehicle detection in video frames using Python, OpenCV, NumPy, and Haar Cascade 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=4" width="100%" alt="divider"/>
 
-## 📡 `root@behrad77:~$ nmap github.stats`
+## 📊 GitHub stats
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=behrad77&show_icons=true&theme=chartreuse-dark&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub stats" width="49%"/>
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=behrad77&layout=compact&theme=chartreuse-dark&hide_border=true&langs_count=6" alt="Top languages" width="49%"/>
+<img src="https://github-stats-extended.vercel.app/api?username=behrad77&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub stats" width="49%"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=behrad77&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" width="49%"/>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=behrad77&theme=chartreuse-dark&hide_border=true" alt="GitHub streak" width="98%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=behrad77&theme=tokyonight&hide_border=true" alt="GitHub streak" width="98%"/>
 
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=4" width="100%" alt="divider"/>
 
-## 🌱 `root@behrad77:~$ tail -f learning.log`
+## 🌱 Currently learning
 
 - ⚛️ React & Next.js — building a complete fullstack project
 - 🇩🇪 German — intensive course at RPTU, working toward B1
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=4" width="100%" alt="divider"/>
 
-## 🏴‍☠️ `root@behrad77:~$ cat trophies.log`
+## 🏆 Trophies & activity
 
 <div align="center">
 
 
 <br/><br/>
 
-<img src="https://ghchart.rshah.org/00ff41/behrad77" alt="Contribution chart" width="100%"/>
+<img src="https://ghchart.rshah.org/1f6feb/behrad77" alt="Contribution chart" width="100%"/>
 
 <br/><br/>
 
@@ -171,6 +157,6 @@ Vehicle detection in video frames using Python, OpenCV, NumPy, and Haar Cascade 
 
 *Open to Werkstudent opportunities in Kaiserslautern, hybrid, or remote across Germany.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,50:003b00,100:000000&height=110&section=footer" width="100%" alt="Footer banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=110&section=footer" width="100%" alt="Footer banner"/>
 
 </div>
