@@ -13,6 +13,33 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=4" width="100%" alt="divider"/>
 
+```text
+              .-+*%%%%#+==.                   mohammad@kaiserslautern --------------------------
+           -#%@@@@@@@@@@@@@%+.                . OS: ........................ Germany, Kaiserslautern
+         -%@@@@@@@@@@@@@@@@@@@+.              . Host: ...................... RPTU, M.Sc. Computer Science
+        =@@#**###*****++***#%@@@:             . Kernel: .................... Werkstudent (seeking, 20h/week)
+       .@@=-:::::....:::--===*@@%             . IDE: ....................... VS Code, Linux
+       +@*--:::.......:::--==+#@@.            
+       *@+--::.........::---=+*@@.            . Languages.Programming: ..... JavaScript, Python, Java, PHP
+       +@=--====-:....-=******+#@.            . Languages.Frameworks: ...... React, Next.js, Laravel, Tailwind
+       -%-=++++**+=::=*******#**@:            . Languages.Database: ........ MySQL, SQL
+       -#-==++**===:.+*==*#*#*++%+            . Languages.Real: ............ Persian, English (C1), German (A1→B1)
+       .+=--====--::.=*=-=+++==+%-            
+        -+-:.::..::..:=+::::.:=*#.            . Projects.JavaScript: ....... 61 practice projects
+        :*-:.  ..:-:.:+*=:.:::=#*             . Projects.Python: ........... File pipeline, FTP tools, OpenCV
+         =+-:::::-=+*#%#+===-=*#.             . Projects.Systems: .......... Linux security alerts, IoT/Arduino
+          ++--*########%%%%%+*%+              
+          :#+-+++*+---=*#*++*@%.              - Contact ------------------------------------------
+           -%*=-:-=++**##++*%#.               . Email: ..................... behradzanjani@gmail.com
+           :+#%#*=+#**##**%@*.                . LinkedIn: .................. Mohammad Foad Siroos Zanjani
+       .:.-=--+%@%**###%@@@%#@%+:             . GitHub: .................... behrad77
+    .+#@#---:::-+#@@@@@@@@%#*#@@@#-.          
+ .=#@@@@@@*=:..::-=+*##%##*###%@@@@@%*-:      - GitHub Stats -------------------------------------
+%@@@@@@@@@@@%#+=-:::--==++*##%@@@@@@@@@@%#    . Repos: ..................... 70+ (61 JS practice + featured)
+@@@@@@@@@@@@@@@@@@%######%@@@@@@@@@@@@@@@@    . Focus: ..................... Fullstack / Frontend / Python
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+```
+
 ## 👨‍💻 About me
 
 First-semester M.Sc. Computer Science student at **RPTU Kaiserslautern** (B.Sc. Computer Engineering), based in Kaiserslautern, Germany.
