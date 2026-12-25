@@ -42,6 +42,9 @@ I build internal web tools and dashboards with **JavaScript, HTML5, CSS3, and SQ
 
 ## Featured projects
 
+### ⚡ [JavaScript Practice — 61 Projects](https://github.com/behrad77/javascript-practice)
+61 JavaScript projects organized by topic: DOM & UI, storage (localStorage, cookies, IndexedDB), Fetch/Firebase APIs, Promises & async/await, OOP, and Web Components.
+
 ### 🐍 [Python File Organization & Database Integration Pipeline](https://github.com/behrad77/python-file-organization-pipeline)
 Automates categorizing, processing, and indexing **400+ files** with metadata tracking, using Python (`os`, `glob`, `shutil`), SQLAlchemy, and MySQL on Linux.
 
