@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/behrad77/behrad77/main/dark_mode_v2.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/behrad77/behrad77/main/light_mode_v2.svg">
-  <img alt="Mohammad Foad Siroos Zanjani — GitHub Profile README" src="https://raw.githubusercontent.com/behrad77/behrad77/main/dark_mode_v2.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/behrad77/behrad77/main/dark_mode_v3.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/behrad77/behrad77/main/light_mode_v3.svg">
+  <img alt="Mohammad Foad Siroos Zanjani — GitHub Profile README" src="https://raw.githubusercontent.com/behrad77/behrad77/main/dark_mode_v3.svg" width="100%">
 </picture>
 
 <div align="center">
