@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="600" viewBox="0 0 1080 600">
+<rect width="100%" height="100%" rx="18" fill="#0d1117"/>
+<style>.a{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;fill:#c9d1d9;white-space:pre}.l{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:16px;fill:#f0883e}.v{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:16px;fill:#58a6ff}.t{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:17px;font-weight:bold;fill:#f0883e}.s{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:16px;fill:#8b949e}.d{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:16px;fill:#484f58}</style>
+<text x="28" y="42" class="a" xml:space="preserve">              .-+*%%%%#+==.</text>
+<text x="28" y="64" class="a" xml:space="preserve">           -#%@@@@@@@@@@@@@%+.</text>
+<text x="28" y="86" class="a" xml:space="preserve">         -%@@@@@@@@@@@@@@@@@@@+.</text>
+<text x="28" y="108" class="a" xml:space="preserve">        =@@#**###*****++***#%@@@:</text>
+<text x="28" y="130" class="a" xml:space="preserve">       .@@=-:::::....:::--===*@@%</text>
+<text x="28" y="152" class="a" xml:space="preserve">       +@*--:::.......:::--==+#@@.</text>
+<text x="28" y="174" class="a" xml:space="preserve">       *@+--::.........::---=+*@@.</text>
+<text x="28" y="196" class="a" xml:space="preserve">       +@=--====-:....-=******+#@.</text>
+<text x="28" y="218" class="a" xml:space="preserve">       -%-=++++**+=::=*******#**@:</text>
+<text x="28" y="240" class="a" xml:space="preserve">       -#-==++**===:.+*==*#*#*++%+</text>
+<text x="28" y="262" class="a" xml:space="preserve">       .+=--====--::.=*=-=+++==+%-</text>
+<text x="28" y="284" class="a" xml:space="preserve">        -+-:.::..::..:=+::::.:=*#.</text>
+<text x="28" y="306" class="a" xml:space="preserve">        :*-:.  ..:-:.:+*=:.:::=#*</text>
+<text x="28" y="328" class="a" xml:space="preserve">         =+-:::::-=+*#%#+===-=*#.</text>
+<text x="28" y="350" class="a" xml:space="preserve">          ++--*########%%%%%+*%+</text>
+<text x="28" y="372" class="a" xml:space="preserve">          :#+-+++*+---=*#*++*@%.</text>
+<text x="28" y="394" class="a" xml:space="preserve">           -%*=-:-=++**##++*%#.</text>
+<text x="28" y="416" class="a" xml:space="preserve">           :+#%#*=+#**##**%@*.</text>
+<text x="28" y="438" class="a" xml:space="preserve">       .:.-=--+%@%**###%@@@%#@%+:</text>
+<text x="28" y="460" class="a" xml:space="preserve">    .+#@#---:::-+#@@@@@@@@%#*#@@@#-.</text>
+<text x="28" y="482" class="a" xml:space="preserve"> .=#@@@@@@*=:..::-=+*##%##*###%@@@@@%*-:</text>
+<text x="28" y="504" class="a" xml:space="preserve">%@@@@@@@@@@@%#+=-:::--==++*##%@@@@@@@@@@%#</text>
+<text x="28" y="526" class="a" xml:space="preserve">@@@@@@@@@@@@@@@@@@%######%@@@@@@@@@@@@@@@@</text>
+<text x="28" y="548" class="a" xml:space="preserve">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+<text x="470" y="42" class="t">mohammad@kaiserslautern</text><text x="720" y="42" class="d">--------------------------</text>
+<text x="470" y="66"><tspan class="s">. </tspan><tspan class="l">OS:</tspan><tspan class="d"> ............................... </tspan><tspan class="v">Germany, Kaiserslautern</tspan></text>
+<text x="470" y="90"><tspan class="s">. </tspan><tspan class="l">Host:</tspan><tspan class="d"> ............................. </tspan><tspan class="v">RPTU — M.Sc. Computer Science</tspan></text>
+<text x="470" y="114"><tspan class="s">. </tspan><tspan class="l">Kernel:</tspan><tspan class="d"> ........................... </tspan><tspan class="v">Werkstudent (seeking, 20h/week)</tspan></text>
+<text x="470" y="138"><tspan class="s">. </tspan><tspan class="l">IDE:</tspan><tspan class="d"> .............................. </tspan><tspan class="v">VS Code, Linux</tspan></text>
+<text x="470" y="186"><tspan class="s">. </tspan><tspan class="l">Languages.Programming:</tspan><tspan class="d"> ............ </tspan><tspan class="v">JavaScript, Python, Java, PHP</tspan></text>
+<text x="470" y="210"><tspan class="s">. </tspan><tspan class="l">Languages.Frameworks:</tspan><tspan class="d"> ............. </tspan><tspan class="v">React, Next.js, Laravel, Tailwind</tspan></text>
+<text x="470" y="234"><tspan class="s">. </tspan><tspan class="l">Languages.Database:</tspan><tspan class="d"> ............... </tspan><tspan class="v">MySQL, SQL</tspan></text>
+<text x="470" y="258"><tspan class="s">. </tspan><tspan class="l">Languages.Real:</tspan><tspan class="d"> ................... </tspan><tspan class="v">Persian, English (C1), German (A1 → B1)</tspan></text>
+<text x="470" y="306"><tspan class="s">. </tspan><tspan class="l">Projects.JavaScript:</tspan><tspan class="d"> .............. </tspan><tspan class="v">61 practice projects</tspan></text>
+<text x="470" y="330"><tspan class="s">. </tspan><tspan class="l">Projects.Python:</tspan><tspan class="d"> .................. </tspan><tspan class="v">File pipeline, FTP tools, OpenCV</tspan></text>
+<text x="470" y="354"><tspan class="s">. </tspan><tspan class="l">Projects.Systems:</tspan><tspan class="d"> ................. </tspan><tspan class="v">Linux security alerts, IoT / Arduino</tspan></text>
+<text x="470" y="402" class="s">- Contact</text><text x="580" y="402" class="d">--------------------------------------</text>
+<text x="470" y="426"><tspan class="s">. </tspan><tspan class="l">Email:</tspan><tspan class="d"> ............................ </tspan><tspan class="v">behradzanjani@gmail.com</tspan></text>
+<text x="470" y="450"><tspan class="s">. </tspan><tspan class="l">LinkedIn:</tspan><tspan class="d"> ......................... </tspan><tspan class="v">Mohammad Foad Siroos Zanjani</tspan></text>
+<text x="470" y="474"><tspan class="s">. </tspan><tspan class="l">GitHub:</tspan><tspan class="d"> ........................... </tspan><tspan class="v">behrad77</tspan></text>
+<text x="470" y="522" class="s">- GitHub Stats</text><text x="580" y="522" class="d">--------------------------------------</text>
+<text x="470" y="546"><tspan class="s">. </tspan><tspan class="l">Repos:</tspan><tspan class="d"> ............................ </tspan><tspan class="v">70+ (61 JS practice + featured)</tspan></text>
+<text x="470" y="570"><tspan class="s">. </tspan><tspan class="l">Focus:</tspan><tspan class="d"> ............................ </tspan><tspan class="v">Fullstack / Frontend / Python</tspan></text>
+</svg>
