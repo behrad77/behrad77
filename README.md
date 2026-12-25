@@ -11,7 +11,7 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=4" width="100%" alt="divider"/>
 
 ## 👨‍💻 About me
 
@@ -24,7 +24,7 @@ I build internal web tools and dashboards with **JavaScript, HTML5, CSS3, and SQ
 - 🌍 English C1 (IELTS 7.0) · German A1, intensive course in progress · Persian native
 - 📍 Kaiserslautern, Germany — open to hybrid and remote roles
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=4" width="100%" alt="divider"/>
 
 ## 🛠️ Tech stack
 
@@ -45,7 +45,7 @@ I build internal web tools and dashboards with **JavaScript, HTML5, CSS3, and SQ
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=4" width="100%" alt="divider"/>
 
 ## 🚀 Featured projects
 
@@ -85,7 +85,7 @@ Mobile app built with MIT App Inventor, connected to Arduino microcontrollers vi
 ### 🚗 Car Detector with Python and OpenCV
 Vehicle detection in video frames using Python, OpenCV, NumPy, and Haar Cascade classifiers.
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=4" width="100%" alt="divider"/>
 
 ## 📊 GitHub stats
 
@@ -100,14 +100,14 @@ Vehicle detection in video frames using Python, OpenCV, NumPy, and Haar Cascade 
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=4" width="100%" alt="divider"/>
 
 ## 🌱 Currently learning
 
 - ⚛️ React & Next.js — building a complete fullstack project
 - 🇩🇪 German — intensive course at RPTU, working toward B1
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=4" width="100%" alt="divider"/>
 
 ## 🏆 Trophies & activity
 
@@ -135,11 +135,19 @@ Vehicle detection in video frames using Python, OpenCV, NumPy, and Haar Cascade 
 <img src="https://anya-github-stats.vercel.app/api/langstack?username=behrad77&theme=tokyonight&limit=8" alt="Language stack"/>
 <img src="https://anya-github-stats.vercel.app/api/contribution-act?username=behrad77&theme=tokyonight" alt="Contribution activity"/>
 
+
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=behrad77&theme=tokyonight" alt="Profile details"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=behrad77&theme=tokyonight" alt="Repositories per language"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=behrad77&theme=tokyonight" alt="Most commit language"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=behrad77&theme=tokyonight&utcOffset=1" alt="Productive time"/>
+
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote"/>
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=4" width="100%" alt="divider"/>
 
 <div align="center">
 
