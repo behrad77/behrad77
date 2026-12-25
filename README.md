@@ -48,24 +48,6 @@ I build internal web tools and dashboards with **JavaScript, HTML5, CSS3, and SQ
 
 ## 🚀 Featured projects
 
-<div align="center">
-
-<a href="https://github.com/behrad77/javascript-practice">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=behrad77&repo=javascript-practice&theme=tokyonight&hide_border=true" alt="JavaScript Practice — 61 Projects"/>
-</a>
-<a href="https://github.com/behrad77/python-file-organization-pipeline">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=behrad77&repo=python-file-organization-pipeline&theme=tokyonight&hide_border=true" alt="Python File Organization Pipeline"/>
-</a>
-
-<a href="https://github.com/behrad77/linux-security-alerts">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=behrad77&repo=linux-security-alerts&theme=tokyonight&hide_border=true" alt="Linux Security Alerts"/>
-</a>
-<a href="https://github.com/behrad77/ftp-upload-tools">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=behrad77&repo=ftp-upload-tools&theme=tokyonight&hide_border=true" alt="FTP Upload Tools"/>
-</a>
-
-</div>
-
 ### ⚡ [JavaScript Practice — 61 Projects](https://github.com/behrad77/javascript-practice)
 61 JavaScript projects organized by topic: DOM & UI, storage (localStorage, cookies, IndexedDB), Fetch/Firebase APIs, Promises & async/await, OOP, and Web Components.
 
@@ -90,11 +72,6 @@ Vehicle detection in video frames using Python, OpenCV, NumPy, and Haar Cascade 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=behrad77&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=behrad77&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" height="165"/>
-
-<br/>
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=behrad77&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165"/>
 
 </div>
@@ -108,15 +85,11 @@ Vehicle detection in video frames using Python, OpenCV, NumPy, and Haar Cascade 
 
 ---
 
-## 🏆 Trophies & activity
+## 📈 Contribution activity
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=behrad77&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=6" alt="GitHub trophies"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=behrad77&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" width="100%"/>
+<img src="https://ghchart.rshah.org/1f6feb/behrad77" alt="Contribution chart" width="100%"/>
 
 <br/><br/>
 
