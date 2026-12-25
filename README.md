@@ -7,6 +7,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammad-foad-siroos-zanjani-7a2342158)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:behradzanjani@gmail.com)
 [![Location](https://img.shields.io/badge/Kaiserslautern-Germany-1f6feb?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
+![Profile views](https://komarev.com/ghpvc/?username=behrad77&label=Profile%20views&color=1f6feb&style=for-the-badge)
 
 </div>
 
@@ -127,6 +128,12 @@ Vehicle detection in video frames using Python, OpenCV, NumPy, and Haar Cascade 
 </picture>
 
 <br/>
+
+
+<br/><br/>
+
+<img src="https://anya-github-stats.vercel.app/api/langstack?username=behrad77&theme=tokyonight&limit=8" alt="Language stack"/>
+<img src="https://anya-github-stats.vercel.app/api/contribution-act?username=behrad77&theme=tokyonight" alt="Contribution activity"/>
 
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote"/>
 
