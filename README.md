@@ -1,12 +1,18 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/behrad77/behrad77/main/dark_mode_v6.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/behrad77/behrad77/main/light_mode_v6.svg">
-  <img alt="Mohammad Foad Siroos Zanjani — GitHub Profile README" src="https://raw.githubusercontent.com/behrad77/behrad77/main/dark_mode_v6.svg" width="100%">
-</picture>
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003b00,100:00ff41&height=220&section=header&text=Mohammad%20Foad%20Siroos%20Zanjani&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=M.Sc.%20Computer%20Science%20%40%20RPTU%20Kaiserslautern&descAlignY=58&descSize=18" width="100%" alt="Header banner"/>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/behrad77/behrad77/main/dark_mode_v6.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/behrad77/behrad77/main/light_mode_v6.svg">
+  <img alt="Mohammad Foad Siroos Zanjani — GitHub Profile README" src="https://raw.githubusercontent.com/behrad77/behrad77/main/dark_mode_v6.svg" width="85%">
+</picture>
+
+</div>
+
+
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=00FF41&center=true&vCenter=true&width=760&lines=Seeking+a+Werkstudent+role+in+Software+Development;JavaScript+%7C+Python+%7C+React+%7C+SQL+%7C+Linux;61+JavaScript+projects+%C2%B7+Python+automation+%C2%B7+Web+tools;Based+in+Kaiserslautern%2C+Germany" alt="Typing SVG"/></a>
 
