@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=220&section=header&text=Software%20Development%20%7C%20Werkstudent&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20%7C%20Frontend%20%7C%20Python%20%E2%80%94%20Seeking%20Werkstudent%20Role&descAlignY=58&descSize=18" width="100%" alt="Header banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=180&section=header&text=Software%20Development%20%7C%20Werkstudent&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20%7C%20Frontend%20%7C%20Python%20%E2%80%94%20Seeking%20Werkstudent%20Role&descAlignY=58&descSize=18" width="100%" alt="Header banner"/>
 
 <div align="center">
 
@@ -64,17 +64,17 @@ I build internal web tools and dashboards with **JavaScript, HTML5, CSS3, and SQ
 <div align="center">
 
 <a href="https://github.com/behrad77/javascript-practice">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=behrad77&repo=javascript-practice&theme=tokyonight&hide_border=true" alt="JavaScript Practice — 61 Projects"/>
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=behrad77&repo=javascript-practice&theme=tokyonight&hide_border=true" alt="JavaScript Practice — 61 Projects" width="49%"/>
 </a>
 <a href="https://github.com/behrad77/python-file-organization-pipeline">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=behrad77&repo=python-file-organization-pipeline&theme=tokyonight&hide_border=true" alt="Python File Organization Pipeline"/>
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=behrad77&repo=python-file-organization-pipeline&theme=tokyonight&hide_border=true" alt="Python File Organization Pipeline" width="49%"/>
 </a>
 
 <a href="https://github.com/behrad77/linux-security-alerts">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=behrad77&repo=linux-security-alerts&theme=tokyonight&hide_border=true" alt="Linux Security Alerts"/>
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=behrad77&repo=linux-security-alerts&theme=tokyonight&hide_border=true" alt="Linux Security Alerts" width="49%"/>
 </a>
 <a href="https://github.com/behrad77/ftp-upload-tools">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=behrad77&repo=ftp-upload-tools&theme=tokyonight&hide_border=true" alt="FTP Upload Tools"/>
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=behrad77&repo=ftp-upload-tools&theme=tokyonight&hide_border=true" alt="FTP Upload Tools" width="49%"/>
 </a>
 
 </div>
