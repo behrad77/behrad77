@@ -128,7 +128,6 @@ Vehicle detection in video frames using Python, OpenCV, NumPy, and Haar Cascade 
 
 <div align="center">
 
-<img src="https://anya-github-stats.vercel.app/api/trophies?username=behrad77&theme=chartreuse-dark&columns=4" alt="GitHub trophies"/>
 
 <br/><br/>
 
@@ -147,18 +146,11 @@ Vehicle detection in video frames using Python, OpenCV, NumPy, and Haar Cascade 
 
 <br/><br/>
 
-<img src="https://anya-github-stats.vercel.app/api/langstack?username=behrad77&theme=chartreuse-dark&limit=8" alt="Language stack"/>
-<img src="https://anya-github-stats.vercel.app/api/contribution-act?username=behrad77&theme=chartreuse-dark" alt="Contribution activity"/>
 
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=behrad77&theme=chartreuse-dark" alt="Profile details"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=behrad77&theme=chartreuse-dark" alt="Repositories per language"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=behrad77&theme=chartreuse-dark" alt="Most commit language"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=behrad77&theme=chartreuse-dark&utcOffset=1" alt="Productive time"/>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=chartreuse-dark" alt="Dev quote"/>
 
 </div>
 
