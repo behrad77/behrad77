@@ -108,6 +108,32 @@ Vehicle detection in video frames using Python, OpenCV, NumPy, and Haar Cascade 
 
 ---
 
+## 🏆 Trophies & activity
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=behrad77&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=6" alt="GitHub trophies"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=behrad77&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" width="100%"/>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/behrad77/behrad77/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/behrad77/behrad77/output/github-contribution-grid-snake.svg"/>
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/behrad77/behrad77/output/github-contribution-grid-snake.svg" width="100%"/>
+</picture>
+
+<br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote"/>
+
+</div>
+
+---
+
 <div align="center">
 
 *Open to Werkstudent opportunities in Kaiserslautern, hybrid, or remote across Germany.*
