@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
-<rect width="100%" height="100%" rx="18" fill="#ffffff"/>
-<style>.a{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:16px;fill:#1f2328}.l{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:17px;fill:#bc4c00}.v{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:17px;fill:#0969da}.t{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:18px;font-weight:bold;fill:#bc4c00}.s{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:17px;fill:#656d76}.d{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:17px;fill:#d0d7de}</style>
+<rect width="100%" height="100%" rx="18" fill="#0a0f0a"/>
+<style>.a{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:16px;fill:#00ff41}.l{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:17px;fill:#00ff41}.v{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:17px;fill:#39ff14}.t{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:18px;font-weight:bold;fill:#00ff41}.s{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:17px;fill:#008f11}.d{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:17px;fill:#003b00}</style>
 <text x="24" y="38" class="a" xml:space="preserve">....                                 .....</text>
 <text x="24" y="58" class="a" xml:space="preserve">..          .*%@@@@@@@@@@%%%:          ...</text>
 <text x="24" y="78" class="a" xml:space="preserve">.       =@@@@@@@@@@@@@@@@@@@@@@#       ...</text>
